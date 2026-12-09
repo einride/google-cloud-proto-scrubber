@@ -1,6 +1,6 @@
 module go.einride.tech/google-cloud-proto-scrubber
 
-go 1.26.11
+go 1.26.12
 
 require (
 	cloud.google.com/go/longrunning v1.5.0
